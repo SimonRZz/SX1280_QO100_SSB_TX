@@ -1,5 +1,9 @@
 # SX1280 QO-100 SSB/CW Transmitter with GPS-Disciplined Oscillator
 
+> **There is a successor: [QOKE-100](https://github.com/SimonRZz/qoke-100)** ([web page](https://simonrzz.github.io/qoke-100/)),
+> a transceiver with receiver, built from an ESP32-P4, an LR2021 and an SX1280. This repository stays as it is: the
+> transmitter with the Raspberry Pi Pico 2.
+
 > **Work in progress.** It is not yet clear whether this project is useful to anyone
 > beyond my own shack. The README is incomplete, photos will be added later, and some
 > sections may still be inaccurate. If you find it useful or have questions, feel free
@@ -425,4 +429,5 @@ the LO calibration value in the GUI. The value used in this build:
 
 ## License
 
-GPL-3.0 — see [LICENSE](LICENSE)
+[CC BY-NC 4.0](LICENSE) (non-commercial, with credit), as in the original project by Kacper Kidała, SP8ESA.
+An earlier version of this file named the GPL-3.0 by mistake.
